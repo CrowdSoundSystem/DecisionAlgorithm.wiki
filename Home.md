@@ -4,6 +4,8 @@ The algorithm runs off of multiple smaller computations that act together to giv
 * [Tier Module](https://github.com/CrowdSoundSystem/DecisionAlgorithm/wiki/Tier-Module)
 * [Generation Module](https://github.com/CrowdSoundSystem/DecisionAlgorithm/wiki/Generation-Module)
 
+All of the modules use a set of settings as decribed in [Decision Settings](https://github.com/CrowdSoundSystem/DecisionAlgorithm/wiki/Decision-Settings).
+
 To run an iteration of the algorithm you simply run the `run()` command. This does the following in order:
 
 1. Fetch the latest music data from DB
