@@ -1,0 +1,2 @@
+The generation module is the last step in the algorithm.
+Based on teh weight assignment from the previous modules, the generation module sorts the data and returns back the next set of songs to be played in order. The set size is determined in the settings of the algorithm. 
